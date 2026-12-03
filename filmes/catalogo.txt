@@ -1,0 +1,8 @@
+# M&S PLAY — CATÁLOGO ON DEMAND (FILMES, SÉRIES, ANIMES, DORAMAS, NOVELAS, KIDS)
+# Adicione seus títulos abaixo seguindo o modelo comentado:
+#
+# canal: Nome do Filme ou Série
+# categoria: Filmes
+# logo: https://link-da-capa.jpg
+# qualidade: FHD
+# fonte: https://seu-link-de-video.mp4

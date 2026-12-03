@@ -1,0 +1,8 @@
+# M&S PLAY — LISTA DE CANAIS AO VIVO
+# Adicione seus links abaixo seguindo o modelo comentado:
+#
+# canal: Nome do Canal
+# categoria: TV Aberta
+# logo: https://link-da-logo.png
+# qualidade: FHD
+# fonte: https://seu-link-hls.m3u8
